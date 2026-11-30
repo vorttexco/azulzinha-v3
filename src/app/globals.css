@@ -154,6 +154,71 @@
     color: #000;
   }
 
+  .body-json .table-scroll {
+    width: 100%;
+    margin: 8px 0 24px;
+    overflow-x: auto;
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.08);
+  }
+
+  .body-json table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+
+  .body-json th,
+  .body-json td {
+    padding: 14px 18px;
+    text-align: left;
+    vertical-align: middle;
+    border-bottom: 1px solid #e6e6e6;
+  }
+
+  .body-json th + th,
+  .body-json td + td {
+    border-left: 1px solid #e6e6e6;
+  }
+
+  .body-json tr:last-child td {
+    border-bottom: none;
+  }
+
+  .body-json th,
+  .body-json tr:first-child td {
+    background-color: var(--color-azul);
+    color: #fff;
+    font-weight: 700;
+  }
+
+  .body-json tr:first-child td + td,
+  .body-json th + th {
+    border-left-color: rgba(255, 255, 255, 0.28);
+  }
+
+  .body-json th p,
+  .body-json tr:first-child td p {
+    color: #fff;
+    font-weight: 700;
+  }
+
+  .body-json th p,
+  .body-json td p {
+    margin-bottom: 0;
+    font-size: 16px;
+    line-height: 140%;
+  }
+
+  .body-json tr:nth-child(even) td {
+    background-color: var(--color-cinza-claro);
+  }
+
+  .body-json tr:nth-child(odd):not(:first-child) td {
+    background-color: #fff;
+  }
+
   .body-json .leia-mais {
     background-color: #F5F5F5;
     border-left: 4px solid var(--color-laranja);
@@ -240,8 +305,15 @@
     }
 
     .body-json p,
-    .body-json ul li {
+    .body-json ul li,
+    .body-json th p,
+    .body-json td p {
       font-size: 16px;
+    }
+
+    .body-json th,
+    .body-json td {
+      padding: 12px 14px;
     }
 
     .body-json .accordion-container details {

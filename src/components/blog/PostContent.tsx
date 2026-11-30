@@ -24,7 +24,9 @@ function getPostHtml(post: BlogPost): string {
       .replace(
         /(<h2\b[^>]*>\s*)(\p{Ll})/gu,
         (_m, prefix, char) => prefix + char.toUpperCase()
-      );
+      )
+      .replace(/<table\b/gi, "<div class='table-scroll'><table")
+      .replace(/<\/table>/gi, "</table></div>");
   }
   return "";
 }

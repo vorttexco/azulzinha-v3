@@ -24,7 +24,7 @@ const caixaFont = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "azulzinha da CAIXA",
+  title: "azulzinha da Caixa",
   description: OG_IMAGE_ALT,
   robots: {
     index: true,

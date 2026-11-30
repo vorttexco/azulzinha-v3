@@ -62,7 +62,7 @@ const modelosGasDoPovo: ProdutosSectionCard[] = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Programa Gás do Povo | azulzinha da CAIXA",
+  title: "Programa Gás do Povo | azulzinha da Caixa",
   description:
     "Peça sua azulzinha com aluguel zero e taxas especiais para o seu ramo de atividade. Aproveite a promoção por tempo limitado! Clique e saiba mais.",
   path: "/programa-gas-do-povo",

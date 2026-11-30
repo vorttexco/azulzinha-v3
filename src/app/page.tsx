@@ -14,7 +14,7 @@ import CtaSection from "@/components/shared/CtaSection";
 import Footer from "@/components/shared/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Home | azulzinha da CAIXA",
+  title: "Home | azulzinha da Caixa",
   description:
     "A azulzinha da CAIXA tem a solução ideal para você vender mais no presencial, na internet e gerenciar seu negócio com agilidade e segurança. Descubra aqui!",
   path: "/",

@@ -4,7 +4,7 @@ import NotFoundContent from "@/components/not-found/NotFoundContent";
 import Footer from "@/components/shared/Footer";
 
 export const metadata: Metadata = {
-  title: "Not Found | azulzinha da CAIXA",
+  title: "Not Found | azulzinha da Caixa",
   description: "A página que tentou acessar não está disponível.",
   robots: { index: false },
 };

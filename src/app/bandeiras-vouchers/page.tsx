@@ -11,7 +11,7 @@ import MaquininhasSection from "@/components/bandeiras-vouchers/MaquininhasSecti
 import Footer from "@/components/shared/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Bandeiras e vouchers | azulzinha da CAIXA",
+  title: "Bandeiras e vouchers | azulzinha da Caixa",
   description:
     "Sua azulzinha já vem com as principais bandeiras nacionais, regionais e internacionais habilitadas! Confira a rede de aceitação e saiba como habilitar os vouchers de benefícios.",
   path: "/bandeiras-vouchers",

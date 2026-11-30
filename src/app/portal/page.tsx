@@ -10,7 +10,7 @@ import SimpleVideoSection from "@/components/shared/SimpleVideoSection";
 import PortalFaqSection from "@/components/gestao-portal/PortalFaqSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Portal da azulzinha | azulzinha da CAIXA",
+  title: "Portal da azulzinha | azulzinha da Caixa",
   description:
     "No Portal da azulzinha você consegue administrar suas vendas, antecipar recebíveis, consultar recebimentos futuros e muito mais com um simples acesso. Conheça!",
   path: "/portal",

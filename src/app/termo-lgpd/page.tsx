@@ -6,7 +6,7 @@ import LgpdTermsContent from "@/components/termo-lgpd/LgpdTermsContent";
 import Footer from "@/components/shared/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "LGPD | azulzinha da CAIXA",
+  title: "LGPD | azulzinha da Caixa",
   description:
     "Lei Geral de Proteção de Dados: leia a declaração de aceite aos termos e condições para uso de informações e dados pessoais e outras avenças deste site.",
   path: "/termo-lgpd",

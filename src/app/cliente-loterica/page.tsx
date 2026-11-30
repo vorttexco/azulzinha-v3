@@ -16,7 +16,7 @@ const bandeiras = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Clientes Lotérica | azulzinha da CAIXA",
+  title: "Clientes Lotérica | azulzinha da Caixa",
   description:
     "A azulzinha da CAIXA tem a solução ideal para você vender mais no presencial, na internet e gerenciar seu negócio com agilidade e segurança. Descubra aqui!",
   path: "/cliente-loterica",

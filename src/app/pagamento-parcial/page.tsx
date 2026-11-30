@@ -81,7 +81,7 @@ const habilitarSteps = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Pagamento parcial | azulzinha da CAIXA",
+  title: "Pagamento parcial | azulzinha da Caixa",
   description:
     "Clientes com cartão Visa ou Elo já podem pagar parte da compra com azulzinha e acertar a diferença com outro meio. Saiba como habilitar na azulzinha!",
   path: "/pagamento-parcial",

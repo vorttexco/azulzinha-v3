@@ -10,7 +10,7 @@ import SuaMaquininhaSection from "@/components/bandeiras-vouchers/SuaMaquininhaS
 import MaquininhasSection from "@/components/bandeiras-vouchers/MaquininhasSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "VR Benefícios | azulzinha da CAIXA",
+  title: "VR Benefícios | azulzinha da Caixa",
   description:
     "Sem cartão e sem contato físico: sua azulzinha da CAIXA agora aceita pagamento com VR por QR Code. Saiba como habilitar agora!",
   path: "/bandeiras-vouchers/qr-code",

@@ -11,7 +11,7 @@ import CtaSection from "@/components/shared/CtaSection";
 import Footer from "@/components/shared/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "azulzinha: a maquininha de cartão ideal para seu negócio | azulzinha da CAIXA",
+  title: "azulzinha: a maquininha de cartão ideal para seu negócio | azulzinha da Caixa",
   description:
     "Conheça os modelos das maquininhas da CAIXA, seus benefícios e serviços disponíveis! Clique e escolha a azulzinha ideal para seu negócio!",
   path: "/contrate-a-azulzinha",

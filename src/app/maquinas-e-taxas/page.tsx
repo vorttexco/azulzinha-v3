@@ -11,7 +11,7 @@ import CtaSection from "@/components/shared/CtaSection";
 import Footer from "@/components/shared/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Taxas e tarifas | azulzinha da CAIXA",
+  title: "Taxas e tarifas | azulzinha da Caixa",
   description:
     "Conheça as opções de aluguel e consulte aqui os valores das taxas de débito, crédito, aluguel e antecipação de recebíveis da azulzinha da CAIXA.",
   path: "/maquinas-e-taxas",

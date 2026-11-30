@@ -9,7 +9,7 @@ import Image from "next/image";
 import { asset } from "@/lib/assets";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Recarga de telefonia | azulzinha da CAIXA",
+  title: "Recarga de telefonia | azulzinha da Caixa",
   description:
     "Sabia que a azulzinha da CAIXA permite que você ofereça o serviço de recarga de telefonia para seus clientes? E o melhor disso tudo: sem qualquer custo, basta habilitar!",
   path: "/recarga-de-celulares",

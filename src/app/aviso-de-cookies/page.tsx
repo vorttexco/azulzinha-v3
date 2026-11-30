@@ -6,7 +6,7 @@ import CookieNoticeContent from "@/components/aviso-de-cookies/CookieNoticeConte
 import Footer from "@/components/shared/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Aviso de Cookies | azulzinha da CAIXA",
+  title: "Aviso de Cookies | azulzinha da Caixa",
   description:
     "Saiba como usamos cookies para melhorar o site, medir a audiência, melhorar sua experiência e fornecer conteúdo e publicidade adequados aos seus interesses.",
   path: "/aviso-de-cookies",

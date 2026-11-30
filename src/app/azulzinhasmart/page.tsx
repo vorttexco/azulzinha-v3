@@ -18,7 +18,7 @@ import BlueCta from "@/components/shared/BlueCta";
 import EMaisSection from "@/components/azulzinha-smart/EMaisSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "azulzinha smart | azulzinha da CAIXA",
+  title: "azulzinha smart | azulzinha da Caixa",
   description:
     "Inteligente é simplificar a gestão com azulzinha smart. A maquininha da CAIXA que é compatível com as principais integradoras de aplicativos, centraliza as suas vendas, e ainda é à prova de imprevistos. Conheça!",
   path: "/azulzinhasmart",

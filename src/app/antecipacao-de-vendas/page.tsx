@@ -27,7 +27,7 @@ const vantagensCards = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Antecipação de vendas | azulzinha da CAIXA",
+  title: "Antecipação de vendas | azulzinha da Caixa",
   description:
     "É simples, rápido e flexível: com a azulzinha da CAIXA você faz antecipação automática ou eventual das vendas feitas no crédito à vista ou parcelado.",
   path: "/antecipacao-de-vendas",

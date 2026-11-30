@@ -283,7 +283,7 @@ const faqItems = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Habilite o Pix | azulzinha da CAIXA",
+  title: "Habilite o Pix | azulzinha da Caixa",
   description:
     "Saiba como habilitar o Pix na azulzinha e comece a aceitar pagamentos instantâneos, 24 horas por dia, com o jeito preferido de pagar do consumidor brasileiro.",
   path: "/pix-azulzinha",

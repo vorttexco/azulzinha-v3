@@ -105,7 +105,7 @@ const faqItems = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Depósito judicial | azulzinha da CAIXA",
+  title: "Depósito judicial | azulzinha da Caixa",
   description:
     "Realize depósitos judiciais com cartão de crédito com a azulzinha. Mais praticidade, segurança e possibilidade de parcelamento.",
   path: "/deposito-judicial",

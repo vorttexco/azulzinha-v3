@@ -36,7 +36,7 @@ const cloverVideos = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "azulzinha apresenta Clover | azulzinha da CAIXA",
+  title: "azulzinha apresenta Clover | azulzinha da Caixa",
   description:
     "Transforme sua operação e encante seus clientes com a praticidade e tecnologia de ponta dos dispositivos Clover. Clique e descubra!",
   path: "/clover",

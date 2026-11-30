@@ -10,7 +10,7 @@ import CtaSection from "@/components/shared/CtaSection";
 import Footer from "@/components/shared/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "azulzinha pro | azulzinha da CAIXA",
+  title: "azulzinha pro | azulzinha da Caixa",
   description:
     "azulzinha pro é a famosa maquininha sem fio da CAIXA, ideal para quem precisa levar o terminal até o cliente e agilizar o atendimento em horários de pico.",
   path: "/maquininhas/pro",

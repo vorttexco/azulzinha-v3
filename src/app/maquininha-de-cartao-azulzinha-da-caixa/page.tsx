@@ -11,7 +11,7 @@ import FormSection from "@/components/shared/FormSection";
 import Footer from "@/components/shared/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Peça azulzinha | azulzinha da CAIXA",
+  title: "Peça azulzinha | azulzinha da Caixa",
   description:
     "Com azulzinha você pode muito mais: impulsionar suas vendas, oferecer serviços e gerenciar seu negócio com agilidade e segurança. Saiba mais!",
   path: "/maquininha-de-cartao-azulzinha-da-caixa",

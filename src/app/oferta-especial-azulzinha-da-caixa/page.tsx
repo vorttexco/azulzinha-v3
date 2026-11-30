@@ -62,7 +62,7 @@ const modelosOfertaEspecial: ProdutosSectionCard[] = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Sua azulzinha com taxas reduzidas | azulzinha da CAIXA",
+  title: "Sua azulzinha com taxas reduzidas | azulzinha da Caixa",
   description:
     "Peça sua azulzinha com aluguel zero e taxas especiais para o seu ramo de atividade. Aproveite a promoção por tempo limitado! Clique e saiba mais.",
   path: "/oferta-especial-azulzinha-da-caixa",

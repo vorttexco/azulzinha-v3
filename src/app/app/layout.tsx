@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Aplicativo da azulzinha | azulzinha da CAIXA",
+  title: "Aplicativo da azulzinha | azulzinha da Caixa",
   description:
     "Quando o assunto é cuidar das suas vendas em tempo real, conte com as facilidades do App da azulzinha da CAIXA. Baixe agora a última versão!",
   path: "/app",

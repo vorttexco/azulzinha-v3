@@ -41,7 +41,7 @@ const faqItems = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Maquininhas | azulzinha da CAIXA",
+  title: "Maquininhas | azulzinha da Caixa",
   description:
     "Descubra a azulzinha ideal para o seu negócio! Reunimos aqui todas as opções de aluguel de maquininha da CAIXA para te ajudar a vender mais.",
   path: "/maquininhas",

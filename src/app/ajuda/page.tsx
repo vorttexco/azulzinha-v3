@@ -11,7 +11,7 @@ import faqData from "@/app/ajuda/faqData";
 import regulatoryFaqData from "@/app/ajuda/regulatoryFaqData";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Ajuda | azulzinha da CAIXA",
+  title: "Ajuda | azulzinha da Caixa",
   description:
     "Assista aos tutoriais em vídeo e confira as dúvidas mais frequentes para você aproveitar ao máximo tudo que a azulzinha tem a oferecer.",
   path: "/ajuda",

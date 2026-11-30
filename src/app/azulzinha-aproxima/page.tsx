@@ -44,7 +44,7 @@ const faqItems = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "azulzinha aproxima | azulzinha da CAIXA",
+  title: "azulzinha aproxima | azulzinha da Caixa",
   description:
     "Para transformar um celular ou tablet em maquininha, conte com azulzinha aproxima. Instale o App em até 5 aparelhos e receba pro aproximação, Pix e carteiras digitais.",
   path: "/azulzinha-aproxima",

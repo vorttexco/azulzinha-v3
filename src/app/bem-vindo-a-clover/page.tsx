@@ -37,7 +37,7 @@ const cloverVideos = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Bem-vindo à Clover: Soluções em Pagamentos | azulzinha da CAIXA",
+  title: "Bem-vindo à Clover: Soluções em Pagamentos | azulzinha da Caixa",
   description:
     "Conheça todas funcionalidades e aproveite ao máximo seu dispostivo: manuais, aplicativos, suporte, dashboard e muito mais. Clique e confira agora!",
   path: "/bem-vindo-a-clover",

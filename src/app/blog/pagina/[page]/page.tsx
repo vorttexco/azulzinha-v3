@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: BlogListPageProps): Promise<M
   if (!page) return { robots: { index: false, follow: false } };
 
   return pageMetadata({
-    title: `Blog da azulzinha – Página ${page} | azulzinha da CAIXA`,
+    title: `Blog da azulzinha – Página ${page} | azulzinha da Caixa`,
     description: `Página ${page} dos artigos do Blog da azulzinha: dicas, tutoriais, tendências de mercado e novidades da maquininha de cartões da CAIXA.`,
     path: blogPagePath(page),
   });

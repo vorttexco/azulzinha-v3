@@ -111,7 +111,7 @@ const highlightCards: CarouselCard[] = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Crediário azulzinha: amplie suas vendas | azulzinha da CAIXA",
+  title: "Crediário azulzinha: amplie suas vendas | azulzinha da Caixa",
   description:
     "Com a azulzinha da CAIXA, seus clientes têm crediário fácil via cartão de crédito em até 48x. Venda a prazo, receba à vista e aumente seu faturamento. Clique e confira agora!",
   path: "/crediario-azulzinha",

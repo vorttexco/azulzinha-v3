@@ -35,7 +35,7 @@ const vantagensTef = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "azulzinha TEF | azulzinha da CAIXA",
+  title: "azulzinha TEF | azulzinha da Caixa",
   description:
     "Para negócios com grande volume de transações e automação comercial, azulzinha TEF é a solução ideal e mais utilizada pelo varejo. Facilite a conciliação e ganhe agilidade no atendimento.",
   path: "/maquininhas/tef",

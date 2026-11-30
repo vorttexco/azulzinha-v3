@@ -24,7 +24,7 @@ export async function generateMetadata({
 
   if (!post) {
     return {
-      title: "Not Found | azulzinha da CAIXA",
+      title: "Not Found | azulzinha da Caixa",
       description: "A página que tentou acessar não está disponível.",
       robots: { index: false, follow: false },
     };
@@ -33,7 +33,7 @@ export async function generateMetadata({
   const image = blogPostImage(post);
 
   return pageMetadata({
-    title: `${post.title} | azulzinha da CAIXA`,
+    title: `${post.title} | azulzinha da Caixa`,
     description: post.description,
     path: `/blog/${post.postId}`,
     imageUrl: image.url,

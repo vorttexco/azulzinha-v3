@@ -6,7 +6,7 @@ import PrivacyPolicyContent from "@/components/politica-de-privacidade/PrivacyPo
 import Footer from "@/components/shared/Footer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Política de Privacidade | azulzinha da CAIXA",
+  title: "Política de Privacidade | azulzinha da Caixa",
   description:
     "Confira a política de privacidade quanto à coleta,  utilização, compartilhamento e segurança de seus dados pessoais ao visitar o nosso site.",
   path: "/politica-de-privacidade",

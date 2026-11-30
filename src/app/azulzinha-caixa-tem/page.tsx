@@ -222,7 +222,7 @@ const faqItems = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "CAIXA Tem | azulzinha da CAIXA",
+  title: "CAIXA Tem | azulzinha da Caixa",
   description:
     "Empreendedores MEIs que possuem a conta CAIXA Tem podem começar a vender com a azulzinha, a maquininha de cartões da CAIXA. Aproveite essa oportunidade!",
   path: "/azulzinha-caixa-tem",

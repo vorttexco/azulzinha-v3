@@ -39,7 +39,7 @@ const azulzinhaLotericaCards = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "azulzinha para Lotéricas | azulzinha da CAIXA",
+  title: "azulzinha para Lotéricas | azulzinha da Caixa",
   description:
     "A azulzinha da sua lotérica já vem preparada para receber pagamentos com cartões de débito e crédito, de qualquer banco, diretamente no TFL. Saiba mais aqui.",
   path: "/lotericas",

@@ -92,7 +92,7 @@ const faqItems = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Link de Pagamento | azulzinha da CAIXA",
+  title: "Link de Pagamento | azulzinha da Caixa",
   description:
     "Crie links seguros e ilimitados pelo App da azulzinha e venda muito mais pela internet, redes sociais e aplicativos de mensagem sem precisar de site.",
   path: "/link-pagamento",

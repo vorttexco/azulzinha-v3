@@ -7,6 +7,7 @@ import { asset } from "@/lib/assets";
 import FeatureSection from "@/components/shared/FeatureSection";
 import BlueCta from "@/components/shared/BlueCta";
 import Footer from "@/components/shared/Footer";
+import CreditoParceladoSection from "@/components/cliente-loterica/CreditoParceladoSection";
 
 const bandeiras = [
     { src: "/images/bandeiras-vouchers/elo.webp", alt: "Elo", w: "w-23.25", h: "h-7.5" },
@@ -111,9 +112,11 @@ export default function Lotericas() {
                 </div>
             </section>
 
+            <CreditoParceladoSection />
+
             {/* Atendimento */}
             <section className="bg-white">
-                <div className="max-w-360 mx-auto px-7.5 lg:px-25  flex flex-col items-center gap-6">
+                <div className="max-w-360 mx-auto px-7.5 lg:px-25 pt-14 lg:pt-20 flex flex-col items-center gap-6">
                     <h2 className="section-title text-azul text-center">
                         É cliente da Lotérica e precisa de atendimento?
                     </h2>

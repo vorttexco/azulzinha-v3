@@ -42,9 +42,6 @@ function RateTable({ rows }: { rows: { installments: string; rate: string }[] })
 }
 
 export default function CreditoParceladoSection() {
-  const firstHalf = rates.slice(0, 6);
-  const secondHalf = rates.slice(6);
-
   return (
     <section id="credito-parcelado" aria-labelledby="credito-parcelado-titulo" className="bg-cinza-claro">
       <div className="mx-auto flex max-w-360 flex-col items-center gap-8 px-7.5 py-14 lg:gap-10 lg:px-25 lg:py-20">
@@ -53,19 +50,20 @@ export default function CreditoParceladoSection() {
             Crédito Parcelado no Serviço de Conveniência da azulzinha
           </h2>
           <p className="text-[16px] leading-[1.4] text-black lg:text-[18px]">
-            Agora, é possível o parcelamento, em até 12 vezes, das transações elegíveis realizadas com cartão de crédito diretamente no TFL.
+            Parcele pagamentos nas lotéricas em até 12x no cartão de crédito pelo TFL. Os pagamentos elegíveis* feitos nas lotéricas podem ser parcelados pela azulzinha, com praticidade e segurança.
           </p>
           <p className="text-[16px] leading-[1.4] text-black lg:text-[18px]">
-            Na modalidade Crédito Parcelado, será cobrada do portador do cartão a taxa do Serviço de Conveniência, definida de acordo com a quantidade de parcelas escolhida:
+            No Crédito Parcelado, a taxa do Serviço de Conveniência é cobrada do portador do cartão e varia conforme o número de parcelas escolhido:
           </p>
         </div>
 
-        <div className="hidden w-full max-w-[980px] grid-cols-2 gap-6 lg:grid">
-          <RateTable rows={firstHalf} />
-          <RateTable rows={secondHalf} />
-        </div>
-        <div className="w-full lg:hidden">
-          <RateTable rows={rates} />
+        <div className="flex w-full max-w-[820px] flex-col items-center gap-4">
+          <div className="w-full max-w-[560px]">
+            <RateTable rows={rates} />
+          </div>
+          <p className="text-center text-[12px] leading-[1.5] text-[#666666] lg:text-[14px]">
+            * O parcelamento não se aplica a jogos nem ao pagamento de fatura de cartão de crédito.
+          </p>
         </div>
       </div>
     </section>

@@ -50,24 +50,35 @@ export type AppCategory = (typeof APP_CATEGORIES)[number];
 
 const ALL_CATEGORY_LABEL = "Todos os apps";
 
-const SIDEBAR_CATEGORIES = [
-  { label: ALL_CATEGORY_LABEL },
-  ...APP_CATEGORIES.map((label) => ({ label })),
-];
+export interface CardContactLink {
+  label: string;
+  href: string;
+}
 
 export interface CardItem {
   logo?: string;
   title: string;
   description: string;
   link?: string;
-  category: AppCategory[];
+  category: string[];
+  phones?: CardContactLink[];
+  emails?: string[];
+  websites?: CardContactLink[];
 }
 
 interface CategorizedCardsSectionProps {
   data: CardItem[];
+  categories?: readonly string[];
   title?: string;
   subtitle?: string;
   searchPlaceholder?: string;
+}
+
+function normalizeSearch(text: string) {
+  return text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
 }
 
 function AppCard({ item }: { item: CardItem }) {
@@ -108,7 +119,35 @@ function AppCard({ item }: { item: CardItem }) {
     return { main: mainLines.join("\n"), contactInfo };
   };
 
-  const { main, contactInfo } = parseDescription(item.description);
+  const structuredContacts = [
+    ...(item.phones?.length
+      ? [{ type: "telefone" as const, label: "Telefone:", values: item.phones }]
+      : []),
+    ...(item.emails?.length
+      ? [
+          {
+            type: "email" as const,
+            label: "Email:",
+            values: item.emails.map((email) => ({ label: email, href: `mailto:${email}` })),
+          },
+        ]
+      : []),
+    ...(item.websites?.length
+      ? [{ type: "site" as const, label: "Site:", values: item.websites }]
+      : []),
+  ];
+  const parsed = parseDescription(item.description);
+  const main = parsed.main;
+  const contactInfo =
+    structuredContacts.length > 0
+      ? structuredContacts
+      : parsed.contactInfo.map((info) => ({
+          ...info,
+          values: info.values.map((value) => ({
+            label: value,
+            href: info.type === "telefone" ? `tel:${value.replace(/\D/g, "")}` : `mailto:${value}`,
+          })),
+        }));
 
   return (
     <div className="relative rounded-xl border border-[#F1F1F1] shadow-[0px_4px_10px_0px_#00000014] bg-white p-6 flex flex-col">
@@ -139,42 +178,32 @@ function AppCard({ item }: { item: CardItem }) {
         </div>
       )}
       <h4 className="text-gray-800 text-[18px] font-normal leading-[140%] mb-2">{item.title}</h4>
-      <p
-        className={`text-gray-600 text-[14px] font-normal leading-[140%] whitespace-pre-line ${expanded ? "" : "line-clamp-5"}`}
-      >
-        {main}
-      </p>
+      {main && (
+        <p
+          className={`text-gray-600 text-[14px] font-normal leading-[140%] whitespace-pre-line ${expanded ? "" : "line-clamp-5"}`}
+        >
+          {main}
+        </p>
+      )}
 
       {expanded && contactInfo.length > 0 && (
         <div className="mt-4 pt-4 border-t border-[#F1F1F1] space-y-3">
-          {contactInfo.map((info, idx) => (
-            <div key={idx}>
+          {contactInfo.map((info) => (
+            <div key={info.label}>
               <p className="text-gray-600 text-[13px] font-normal mb-1">{info.label}</p>
-              {info.type === "telefone" ? (
-                <div className="space-y-1">
-                  {info.values.map((tel, tidx) => (
-                    <a
-                      key={tidx}
-                      href={`tel:${tel.replace(/\D/g, "")}`}
-                      className="text-laranja text-[14px] font-normal hover:underline block"
-                    >
-                      {tel}
-                    </a>
-                  ))}
-                </div>
-              ) : (
-                <div className="space-y-1">
-                  {info.values.map((email, eidx) => (
-                    <a
-                      key={eidx}
-                      href={`mailto:${email}`}
-                      className="text-laranja text-[14px] font-normal hover:underline block"
-                    >
-                      {email}
-                    </a>
-                  ))}
-                </div>
-              )}
+              <div className="space-y-1">
+                {info.values.map((value, valueIndex) => (
+                  <a
+                    key={`${value.href}-${valueIndex}`}
+                    href={value.href}
+                    target={info.type === "site" ? "_blank" : undefined}
+                    rel={info.type === "site" ? "noopener noreferrer" : undefined}
+                    className="text-laranja text-[14px] font-normal hover:underline block"
+                  >
+                    {value.label}
+                  </a>
+                ))}
+              </div>
             </div>
           ))}
         </div>
@@ -199,6 +228,7 @@ function CardGrid({ items }: { items: CardItem[] }) {
 
 export default function CategorizedCardsSection({
   data,
+  categories = APP_CATEGORIES,
   title = "",
   subtitle,
   searchPlaceholder,
@@ -207,28 +237,33 @@ export default function CategorizedCardsSection({
   const [search, setSearch] = useState("");
   const [sortOrder, setSortOrder] = useState<"asc" | "desc">("asc");
 
+  const sidebarCategories = useMemo(
+    () => [{ label: ALL_CATEGORY_LABEL }, ...categories.map((label) => ({ label }))],
+    [categories]
+  );
+
   const isSearching = search.trim().length > 0;
-  const selectedCategory = activeCategory === 0 ? null : APP_CATEGORIES[activeCategory - 1];
+  const selectedCategory = activeCategory === 0 ? null : categories[activeCategory - 1];
 
   const filteredItems = useMemo(() => {
-    const term = search.trim().toLowerCase();
+    const term = normalizeSearch(search.trim());
 
     const items = data.filter((item) => {
+      if (term) return normalizeSearch(item.title).includes(term);
       if (selectedCategory && !item.category.includes(selectedCategory)) return false;
-      if (!term) return true;
-      return (
-        item.title.toLowerCase().includes(term) || item.description.toLowerCase().includes(term)
-      );
+      return true;
     });
 
     return [...items].sort((a, b) =>
-      sortOrder === "asc" ? a.title.localeCompare(b.title) : b.title.localeCompare(a.title)
+      sortOrder === "asc"
+        ? a.title.toLowerCase().localeCompare(b.title.toLowerCase(), "pt")
+        : b.title.toLowerCase().localeCompare(a.title.toLowerCase(), "pt")
     );
   }, [data, selectedCategory, search, sortOrder]);
 
   const heading = isSearching
     ? `Resultados para "${search}"`
-    : SIDEBAR_CATEGORIES[activeCategory].label;
+    : (sidebarCategories[activeCategory]?.label ?? ALL_CATEGORY_LABEL);
 
   return (
     <CategorizedLayout
@@ -237,7 +272,7 @@ export default function CategorizedCardsSection({
       searchPlaceholder={searchPlaceholder}
       search={search}
       onSearchChange={setSearch}
-      categories={SIDEBAR_CATEGORIES}
+      categories={sidebarCategories}
       activeIndex={activeCategory}
       onSelectCategory={setActiveCategory}
       heading={heading}

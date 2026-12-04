@@ -7,7 +7,7 @@ import VideoSection from "@/components/shared/VideoSection";
 import PortalCloverSection from "@/components/bem-vindo-a-clover/PortalCloverSection";
 import CloverAppsSection from "@/components/clover/CloverAppsSection";
 import CategorizedCardsSection from "@/components/shared/CategorizedCardsSection";
-import appsData from "@/app/azulzinhasmart/appsData";
+import appsData from "@/app/bem-vindo-a-clover/appsData";
 import HelpCtaSection from "@/components/help/HelpCtaSection";
 import Footer from "@/components/shared/Footer";
 import { SOCIAL_LINKS } from "@/lib/social";
@@ -15,8 +15,7 @@ import { SOCIAL_LINKS } from "@/lib/social";
 const cloverVideos = [
   {
     title: "Como funciona a automação comercial?",
-    videoSrc:
-      "https://azulzinhadacaixa.com.br/midias/Fiserv_azulzinha_Automacao_Comercial_V3.mp4",
+    videoSrc: "https://azulzinhadacaixa.com.br/midias/Fiserv_azulzinha_Automacao_Comercial_V3.mp4",
   },
   {
     title: "Como aproveitar o Portal Clover?",

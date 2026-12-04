@@ -11,7 +11,7 @@ import MetodosPagamentoSection from "@/components/azulzinha-smart/MetodosPagamen
 import BandeirasSection from "@/components/azulzinha-smart/BandeirasSection";
 import VideoPlanetaSection from "@/components/azulzinha-smart/VideoPlanetaSection";
 import CategorizedCardsSection from "@/components/shared/CategorizedCardsSection";
-import appsData from "@/app/azulzinhasmart/appsData";
+import appsData, { SMART_APP_CATEGORIES } from "@/app/azulzinhasmart/appsData";
 import CtaSection from "@/components/shared/CtaSection";
 import Footer from "@/components/shared/Footer";
 import BlueCta from "@/components/shared/BlueCta";
@@ -41,6 +41,7 @@ export default function AzulzinhaSmartPage() {
       <SimplifiqueSection />
       <CategorizedCardsSection
         data={appsData}
+        categories={SMART_APP_CATEGORIES}
         title="Explore novas opções de aplicativos para otimizar e expandir seu negócio"
         subtitle="Escolha o aplicativo ideal para seu negócio e contrate com facilidade"
         searchPlaceholder="Buscar pelo nome"

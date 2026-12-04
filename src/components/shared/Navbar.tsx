@@ -105,6 +105,19 @@ function columnsFor(label: string): DropdownColumn[] {
   return voceColumns;
 }
 
+function AzulzinhaLogo() {
+  return (
+    <Image
+      src={asset("/images/logo-azulzinha.webp")}
+      alt="azulzinha, a maquininha da Caixa. Uma solução Fiserv."
+      width={1024}
+      height={383}
+      priority
+      className="h-[44px] w-auto lg:h-[48px] xl:h-[64px]"
+    />
+  );
+}
+
 function CaixaCartoesMark({ className }: { className?: string }) {
   return (
     <Image
@@ -375,13 +388,7 @@ export default function Navbar() {
           {/* Left side */}
           <div className="flex items-center gap-12 h-full">
             <Link href="/" className="shrink-0">
-              <Image
-                src={asset("/images/logo-azulzinha.webp")}
-                alt="azulzinha"
-                width={127}
-                height={55}
-                priority
-              />
+              <AzulzinhaLogo />
             </Link>
 
             <ul
@@ -520,13 +527,7 @@ export default function Navbar() {
       {/* Mobile header bar */}
       <div className="flex lg:hidden h-[79px] items-center justify-between px-[30px]">
         <Link href="/" className="shrink-0">
-          <Image
-            src={asset("/images/logo-azulzinha.webp")}
-            alt="azulzinha"
-            width={127}
-            height={55}
-            priority
-          />
+          <AzulzinhaLogo />
         </Link>
 
         <div className="flex items-center gap-3 shrink-0">
@@ -546,13 +547,7 @@ export default function Navbar() {
         <div className="lg:hidden fixed inset-0 z-50 bg-[#006CAD] flex flex-col">
           <div className="flex h-[79px] items-center justify-between px-[30px] shrink-0">
             <Link href="/" onClick={closeMobileMenu} className="shrink-0">
-              <Image
-                src={asset("/images/logo-azulzinha.webp")}
-                alt="azulzinha"
-                width={127}
-                height={55}
-                priority
-              />
+              <AzulzinhaLogo />
             </Link>
             <div className="flex items-center gap-3 shrink-0">
               <CaixaCartoesMark className="h-[12px] w-auto" />
